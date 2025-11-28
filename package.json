@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@zazuko/yasgui": "^4.4.3",
-    "yasgui-geo-tg": "github:Thib-G/yasgui-geo-tg"
+    "yasgui-geo-tg": "file:../yasgui-geo-tg"
   },
   "devDependencies": {
     "vite": "^6.0.7"

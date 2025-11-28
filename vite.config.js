@@ -8,5 +8,9 @@ export default defineConfig({
   },
   server: {
     port: 3000,
+    // Allow serving files from the yasgui-geo-tg sibling directory
+    fs: {
+      allow: ['.', '../yasgui-geo-tg'],
+    },
   },
 });
