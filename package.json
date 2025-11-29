@@ -1,7 +1,7 @@
 {
   "name": "vite-yasgui-project",
   "version": "1.0.0",
-  "description": "A simple project using @triply/yasgui to connect to a SPARQL endpoint.",
+  "description": "A simple project using yasgui to connect to a SPARQL endpoint and yasgui-geo-tg to show results on a map.",
   "main": "src/main.js",
   "scripts": {
     "dev": "vite",
@@ -13,7 +13,7 @@
     "yasgui-geo-tg": "github:Thib-G/yasgui-geo-tg"
   },
   "devDependencies": {
-    "vite": "^6.0.7"
+    "vite": "^7.2.4"
   },
   "keywords": [],
   "author": "",
